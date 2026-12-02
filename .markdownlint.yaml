@@ -1,0 +1,13 @@
+---
+
+# Configuration for markdownlint-cli2 (https://github.com/DavidAnson/markdownlint)
+default: true
+
+# Raise the line-length limit. ADR prose is written as long, unwrapped
+# lines (one sentence/paragraph per line) so diffs stay readable, and
+# inline links can push a line well past 80/120 chars. Code blocks and
+# tables are exempted since wrapping those isn't meaningful.
+MD013:
+  line_length: 160
+  code_blocks: false
+  tables: false
