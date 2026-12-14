@@ -10,6 +10,6 @@ The release version ties back to the [InRule Decision Platform Release Notes](ht
 
 Shortcut links to the latest release packages and templates.
 
-| Deployment | Package |
-|---|---|
+| Deployment     | Package                                                                                                                              |
+|----------------|--------------------------------------------------------------------------------------------------------------------------------------|
 | Docker Compose | [InRule.Docker.Compose.zip](https://github.com/InRule/decision-platform-releases/releases/latest/download/InRule.Docker.Compose.zip) |
