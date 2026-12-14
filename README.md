@@ -1,4 +1,4 @@
-# InRule self-hosted deployment packages and templates
+# InRule Decision Platform deployment packages and templates
 
 InRule supports a variety of [self-hosted deployment options](https://docs.inrule.com/docs/deployment-options) as an alternative to [InRule SaaS](https://docs.inrule.com/docs/category/decisioning/inrule-saas-portal).
 
